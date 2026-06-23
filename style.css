@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #faf8f5; /* Кремді жұмсақ фон */
+    color: #3e2723; /* Қою қоңыр мәтін */
+    line-height: 1.6;
+}
+
+/* Навигациялық мәзір */
+header {
+    background-color: #3e2723; /* Классикалық қою қоңыр */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #d4af37; /* Алтын түсті лого */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d4af37;
+}
+
+/* Бөлімдер стилі */
+section {
+    padding: 80px 8% 40px 8%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #3e2723;
+    margin-bottom: 35px;
+}
+
+/* Басты бет (Hero) */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3e2723;
+    color: #fff;
+    min-height: 75vh;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    margin-bottom: 10px;
+    color: #d4af37;
+}
+
+.subtitle {
+    font-size: 20px;
+    font-style: italic;
+    margin-bottom: 20px;
+    color: #d7ccc8;
+}
+
+.hero-text p {
+    max-width: 600px;
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d4af37;
+    color: #3e2723;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #aa8416;
+}
+
+/* Сурет дизайны */
+.avatar-img {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border: 3px solid #d4af37;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Карточкалар мен Блоктар */
+.card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-left: 5px solid #3e2723;
+}
+
+.card p {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.work-card, .fact-box {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+    border: 1px solid #d7ccc8;
+}
+
+.work-card:hover, .fact-box:hover {
+    transform: translateY(-5px);
+}
+
+.work-card h3 {
+    color: #3e2723;
+    margin-bottom: 15px;
+}
+
+.fact-box {
+    background-color: #efebe9;
+    border-left: 4px solid #d4af37;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    background-color: #1a0c00;
+    color: #a1887f;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+}
+
+/* Адаптивтілік */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+    .nav-links {
+        margin-top: 15px;
+    }
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 40px;
+    }
+    .avatar-img {
+        margin-bottom: 30px;
+        width: 240px;
+        height: 320px;
+    }
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
